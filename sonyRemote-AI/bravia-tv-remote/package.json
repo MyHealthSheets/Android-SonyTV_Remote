@@ -1,0 +1,36 @@
+{
+  "name": "bravia-tv-remote",
+  "version": "1.0.0",
+  "description": "A basic remote control application for Bravia TVs.",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "typescript": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.2",
+    "@types/react-dom": "^17.0.2",
+    "ts-node": "^10.0.0",
+    "jest": "^27.0.0",
+    "@types/jest": "^27.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/breunigs/bravia-auth-and-remote"
+  },
+  "keywords": [
+    "bravia",
+    "tv",
+    "remote",
+    "control"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
